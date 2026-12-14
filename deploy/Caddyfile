@@ -1,0 +1,4 @@
+# HTTPS reverse proxy (Meta only calls HTTPS webhooks). Replace the domain; Caddy gets a Let's Encrypt certificate by itself.
+fnol.example.com {
+    reverse_proxy 127.0.0.1:8000
+}

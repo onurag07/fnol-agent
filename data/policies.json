@@ -1,0 +1,5 @@
+{
+  "RHP12345678": {"holder": "Rakesh Kumar", "status": "active", "start": "2024-01-01", "registered_mobile": "9811122233", "members": ["Rakesh Kumar", "Sunita Kumar", "Aarav Kumar"]},
+  "RHP87654321": {"holder": "Meena Devi", "status": "active", "start": "2025-03-15", "registered_mobile": "9899900011", "members": ["Meena Devi", "Hari Prasad"]},
+  "RHP11112222": {"holder": "Imran Khan", "status": "lapsed", "start": "2023-07-01", "registered_mobile": "9876543210", "members": ["Imran Khan"]}
+}
